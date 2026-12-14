@@ -33,6 +33,4 @@ brew fetch --cask DKarakis/yubiui/yubiui
 brew install --cask --dry-run DKarakis/yubiui/yubiui
 ```
 
-While `v0.1.0` is marked as a GitHub prerelease, append `--except=github_prerelease_version` to the online audit. Remove this exception for a stable release.
-
 See the [main yubiUI repository](https://github.com/DKarakis/yubiUI-desktop) for application development, issues, and release notes.
