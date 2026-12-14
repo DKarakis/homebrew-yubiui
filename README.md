@@ -12,13 +12,6 @@ brew install --cask yubiui
 
 Homebrew 7 and later requires explicit trust for third-party casks. This command trusts only the yubiUI cask, not the entire tap.
 
-Or install directly:
-
-```bash
-brew trust --cask DKarakis/yubiui/yubiui
-brew install --cask DKarakis/yubiui/yubiui
-```
-
 Requirements:
 
 - macOS 13 or later on Apple Silicon
