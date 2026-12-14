@@ -6,12 +6,16 @@ This tap provides the notarized Apple Silicon macOS package for [yubiUI](https:/
 
 ```bash
 brew tap DKarakis/yubiui
+brew trust --cask DKarakis/yubiui/yubiui
 brew install --cask yubiui
 ```
+
+Homebrew 7 and later requires explicit trust for third-party casks. This command trusts only the yubiUI cask, not the entire tap.
 
 Or install directly:
 
 ```bash
+brew trust --cask DKarakis/yubiui/yubiui
 brew install --cask DKarakis/yubiui/yubiui
 ```
 
@@ -29,10 +33,13 @@ For macOS USB HID access, the system may request **Input Monitoring** permission
 For each release, update `Casks/yubiui.rb` with the new version and the DMG's SHA-256, then run:
 
 ```bash
-brew ruby -c Casks/yubiui.rb
-brew audit --cask Casks/yubiui.rb
-brew fetch --cask Casks/yubiui.rb
-brew install --cask --dry-run Casks/yubiui.rb
+brew tap DKarakis/yubiui
+brew trust --cask DKarakis/yubiui/yubiui
+brew audit --cask --strict --online DKarakis/yubiui/yubiui
+brew fetch --cask DKarakis/yubiui/yubiui
+brew install --cask --dry-run DKarakis/yubiui/yubiui
 ```
+
+While `v0.1.0` is marked as a GitHub prerelease, append `--except=github_prerelease_version` to the online audit. Remove this exception for a stable release.
 
 See the [main yubiUI repository](https://github.com/DKarakis/yubiUI-desktop) for application development, issues, and release notes.
