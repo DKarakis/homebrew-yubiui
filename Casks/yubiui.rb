@@ -1,6 +1,6 @@
 cask "yubiui" do
-  version "0.2.1"
-  sha256 "ebbca80b0b7f58efc1fc8399c4ee70ed9f8e5aef68338b90ceb51a9ab7636bc6"
+  version "0.2.2"
+  sha256 "864abd49090e9b2177b20879329e797e811de8bd2311e5db2ebfc6764278e4d1"
 
   url "https://github.com/DKarakis/yubiUI-desktop/releases/download/v#{version}/yubiUI-#{version}.dmg"
   name "yubiUI"
